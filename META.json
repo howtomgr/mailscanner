@@ -1,0 +1,68 @@
+{
+  "category": "mail-filtering",
+  "created_date": "2025-09-15T22:48:58.086869",
+  "default_ports": [
+    25,
+    80,
+    443,
+    2048
+  ],
+  "dependencies": [
+    "perl",
+    "spamassassin",
+    "clamav"
+  ],
+  "description": "MailScanner is a free and open-source Mail Security. Email security system for mail gateways",
+  "difficulty_level": "intermediate",
+  "documentation_url": "https://howtomgr.github.io/mail-filtering/mailscanner",
+  "estimated_setup_time": "15-30 minutes",
+  "features": [
+    "multi-os-support",
+    "comprehensive-documentation",
+    "security-hardening",
+    "performance-optimization",
+    "backup-restore-procedures",
+    "troubleshooting-guides"
+  ],
+  "guide_path": "/mail-filtering/mailscanner",
+  "installation_methods": [
+    "native-packages",
+    "source-compilation"
+  ],
+  "last_updated": "2025-09-15T22:48:58.086896",
+  "license": "Open Source",
+  "maintenance_status": "active",
+  "name": "mailscanner",
+  "repository_url": "https://github.com/howtomgr/mailscanner",
+  "spec_version": "2.0",
+  "subcategory": "mail-filtering",
+  "supported_os": [
+    "rhel",
+    "centos",
+    "rocky",
+    "almalinux",
+    "debian",
+    "ubuntu",
+    "arch",
+    "alpine",
+    "opensuse",
+    "sles",
+    "macos",
+    "freebsd",
+    "windows"
+  ],
+  "tags": [
+    "mail-filtering",
+    "containerization",
+    "orchestration",
+    "observability",
+    "data-storage",
+    "networking",
+    "security",
+    "data-protection",
+    "communication"
+  ],
+  "title": "MailScanner Installation Guide",
+  "version": "1.0.0",
+  "website_url": "https://howtomgr.github.io/mail-filtering/mailscanner"
+}
